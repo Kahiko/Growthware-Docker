@@ -2,7 +2,7 @@
 # Use the official SQL Server 2022 image from Microsoft
 # FROM mcr.microsoft.com/mssql/server:2019-CU25-ubuntu-20.04 as build
 # FROM mcr.microsoft.com/mssql/server:2022-CU12-ubuntu-20.04 as build
-FROM mcr.microsoft.com/mssql/server:2022-latest as build
+FROM mcr.microsoft.com/mssql/server:2022-latest AS build
 
 # EXPOSE 1433
 
